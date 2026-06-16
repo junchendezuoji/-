@@ -1,0 +1,28 @@
+{
+  "name": "data-health",
+  "version": "1.0.0",
+  "description": "健康数据监测小程序项目",
+  "private": true,
+  "scripts": {
+    "dev:mp-weixin": "cd miniprogram && npm run dev:mp-weixin",
+    "dev:h5": "cd miniprogram && npm run dev:h5",
+    "dev:server": "cd server && npm run dev",
+    "start:server": "cd server && npm start",
+    "build:miniprogram": "cd miniprogram && npm run build:mp-weixin",
+    "install:all": "cd miniprogram && npm install && cd ../server && npm install",
+    "test:deps": "echo '测试依赖分离...' && cd miniprogram && npm ls --depth=0 && echo '\\n后端依赖:' && cd ../server && npm ls --depth=0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "健康数据监测项目"
+  },
+  "keywords": [
+    "uni-app",
+    "miniprogram",
+    "health",
+    "thyroid",
+    "monitoring"
+  ],
+  "author": "cjc",
+  "license": "ISC"
+}

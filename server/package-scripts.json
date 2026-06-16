@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "start": "node app.js",
+    "start:sqlite": "node app-sqlite.js",
+    "start:mysql": "node app-db.js",
+    "dev": "nodemon app-sqlite.js",
+    "dev:mysql": "nodemon app-db.js",
+    "init:db": "node scripts/init-db.js"
+  }
+}
